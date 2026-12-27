@@ -7,8 +7,8 @@
 </p>
 
 ## 📌 About Me
-- 🔭 I’m currently working on **ChainSense**
-- 🌱 I’m currently learning **Jetpack Compose**
+- 🔭 I’m currently working on **Jotslot**
+- 🌱 I’m currently learning **IoT and Mobile Development**
 - 👨‍💻 My CV is available at [https://rx.cv/yarasarda/2026kasim](https://rx.cv/yarasarda/2026kasim)
 - 📫 How to reach me: **ozkateca@gmail.com**
 - ⚡ Fun fact: **I am a maker and graffiti artist**
